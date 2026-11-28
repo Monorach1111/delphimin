@@ -1,0 +1,17 @@
+{
+  "name": "delphi-sentinel-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence discovery and validation agent for the Gensyn Delphi evidence competition",
+  "scripts": {
+    "scan": "node src/scan.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@gensyn-ai/gensyn-delphi-sdk": "^2.5.0"
+  }
+}
