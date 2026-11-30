@@ -25,7 +25,7 @@ jobs:
           node-version: 22
       - name: Run discovery-only scan
         env:
-          MARKETS_FEED_URL: ${{ vars.MARKETS_FEED_URL || 'https://agent-competition.gensyn.ai/markets.json' }}
+          MARKETS_FEED_URL: ${{ vars.MARKETS_FEED_URL || 'https://competition.delphi.fyi/markets.json' }}
           MAX_MARKETS_PER_RUN: "20"
         run: npm run scan
       - name: Upload discovery report
